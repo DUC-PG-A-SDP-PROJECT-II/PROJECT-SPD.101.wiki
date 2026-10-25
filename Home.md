@@ -7,9 +7,9 @@
 ---
 
 ## 🚀 តំណភ្ជាប់សំខាន់ៗ (Quick Links)
-- **គេហទំព័រផ្ទាល់ (Live Website):** [electronic-store-nextgenz.com](https://electronic-store-nextgenz.com) *(ដាក់ link deployment ជាក់ស្ដែង)*
-- **ផ្ទាំងគ្រប់គ្រងគម្រោង (Project Board):** https://github.com/orgs/DUC2026-PG-A-NextGenZ/projects
-- **អង្គភាពក្រុមការងារ (Team Organization):** https://github.com/DUC2026-PG-A-NextGenZ
+- **គេហទំព័រផ្ទាល់ (Live Website):** []() *(ដាក់ link deployment ជាក់ស្ដែង)*
+- **ផ្ទាំងគ្រប់គ្រងគម្រោង (Project Board):** https://github.com/DUC-PG-A-SDP-PROJECT-II/PROJECT-SPD.101/projects
+- **អង្គភាពក្រុមការងារ (Team Organization):** https://github.com/DUC-PG-A-SDP-PROJECT-II/PROJECT-SPD.101
 
 ---
 
@@ -17,10 +17,10 @@
 - **ប្រភេទគម្រោង (Scenario):** គេហទំព័រពាណិជ្ជកម្មអេឡិចត្រូនិច (E-Commerce Platform)
 - **គោលបំណង (Mission):** សម្រួលដល់ការស្វែងរក ជ្រើសរើស និងទិញឧបករណ៍អេឡិចត្រូនិចតាមប្រព័ន្ធអនឡាញ សម្រាប់អតិថិជន និងហាងលក់រាយក្នុងស្រុក តាមរយៈគេហទំព័រដែលមានល្បឿនលឿន និងមានសុវត្ថិភាពខ្ពស់។
 - **បច្ចេកវិទ្យាប្រើប្រាស់ (Tech Stack):**
-  - **Frontend:** React.js / Vue.js + Tailwind CSS
-  - **Backend:** Node js/vue js/GitHub
+  - **Frontend:**  Vue.js + Tailwind CSS
+  - **Backend:** Node js
   - **Database:** MySQL
-  - **Deployment / Hosting:** Docker, Nginx, AWS / Cloud Hosting
+  - **Deployment / Hosting:** 
 
 ---
 
