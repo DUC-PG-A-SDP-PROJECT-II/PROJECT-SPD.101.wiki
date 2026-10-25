@@ -29,10 +29,10 @@
 | ឈ្មោះ | តួនាទី | ភារកិច្ចចម្បង |
 | :--- | :--- | :--- |
 | **CHOEUR RATHANY** | Project Manager | រៀបចំផែនការការងារ (Planning), គ្រប់គ្រង Wiki និង Issues |
-| **CHHAY UDOM** | Lead Developer | រៀបចំរចនាសម្ព័ន្ធប្រព័ន្ធ (System Architecture), Core APIs និង Backend Integration |
-| **KOEM POCH** | QA / Tester | សរសេរ និងដំណើរការ Test Cases, ស្វែងរក Bugs និងប្រមូល User Feedback |
-| **KLOT SOPHEAK** | Full-Stack / Frontend Developer | បង្កើត UI Components, ទំព័រ Catalog & Checkout និងតភ្ជាប់ REST APIs |
-| **CHHOY YEANSEU** | DevOps & Testing | ការរៀបចំ Deployment Pipeline, Automated Testing និងសរសេររបាយការណ៍ចុងក្រោយ |
+| **CHHAY UDOM** | Frontend | បង្កើត UI Components, ទំព័រ Catalog & Checkout |
+| **CHHOY YEANSEU** | QA / Tester | សរសេរ និងដំណើរការ Test Cases, ស្វែងរក Bugs និងប្រមូល User Feedback |
+| **KLOT SOPHEAK & KOEM POCH** | Backend |  រៀបចំរចនាសម្ព័ន្ធប្រព័ន្ធ (System Architecture), Core APIs និង Backend Integration, តភ្ជាប់ REST APIs |
+
 
 ---
 
@@ -42,3 +42,4 @@
 3. **Payment Integration:** គាំទ្រការទូទាត់ប្រាក់ (ដូចជា KHQR ឬ Bank Transfer)
 4. **User & Order Management:** គណនីអតិថិជន និងប្រវត្តិបញ្ជាទិញ
 5. **Admin Dashboard:** គ្រប់គ្រងស្តុកទំនិញ ការបញ្ជាទិញ និងរបាយការណ៍លក់
+6. **Smarter:** provide user recommendation base social profile
