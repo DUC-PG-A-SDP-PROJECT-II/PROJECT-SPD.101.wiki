@@ -1,4 +1,4 @@
-# NextGenZ - គម្រោងគេហទំព័រ Electronic Store
+# - គម្រោងគេហទំព័រ Electronic Store
 
 សូមស្វាគមន៍មកកាន់ទំព័រឯកសារផ្លូវការ (Wiki Documentation) នៃគម្រោងគេហទំព័រពាណិជ្ជកម្មអេឡិចត្រូនិច (E-Commerce Website) របស់យើង។ គម្រោងនេះត្រូវបានបង្កើតឡើងសម្រាប់មុខវិជ្ជា **Software Project Development (2026)**។
 
