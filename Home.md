@@ -18,7 +18,7 @@
 - **គោលបំណង (Mission):** សម្រួលដល់ការស្វែងរក ជ្រើសរើស និងទិញឧបករណ៍អេឡិចត្រូនិចតាមប្រព័ន្ធអនឡាញ សម្រាប់អតិថិជន និងហាងលក់រាយក្នុងស្រុក តាមរយៈគេហទំព័រដែលមានល្បឿនលឿន និងមានសុវត្ថិភាពខ្ពស់។
 - **បច្ចេកវិទ្យាប្រើប្រាស់ (Tech Stack):**
   - **Frontend:** React.js / Vue.js + Tailwind CSS
-  - **Backend:** Node.js / Laravel (REST APIs)
+  - **Backend:** Node js/vue js/GitHub
   - **Database:** MySQL
   - **Deployment / Hosting:** Docker, Nginx, AWS / Cloud Hosting
 
